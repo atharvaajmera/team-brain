@@ -43,7 +43,7 @@ The easiest way to run TeamBrain is via Docker Compose, which automatically spin
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/yourusername/team-brain.git
+git clone https://github.com/atharvaajmera/team-brain.git
 cd team-brain
 ```
 
