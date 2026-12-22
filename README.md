@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/Tests-40/40_Passing-brightgreen?style=for-the-badge" alt="Tests 40/40">
 </p>
 
+<p align="center">
+  <img src="assets/team-brain-promo.gif" alt="A user asks TeamBrain a question in Slack and TeamBrain answers with linked sources" width="880" />
+</p>
+
 A privacy-aware Retrieval-Augmented Generation (RAG) system that ingests your team's Slack conversations and lets you search, summarize, and ask questions about them using natural language. TeamBrain connects directly to your Slack workspace, processes engineering discussions, and answers complex queries without leaking private data to the cloud.
 
 ---
